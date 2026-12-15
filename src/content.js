@@ -267,7 +267,9 @@ export const interview = [
 
 export const certs = [
   { name: "AWS Certified Cloud Practitioner", issuer: "Amazon Web Services", when: "2023, renewed Oct 2026, valid until 2029",
-    href: "https://drive.google.com/file/d/105Y2UhpDtHZ4K-49r94T_nVAWXDQtuZR/view?usp=sharing" },
+    href: "https://www.credly.com/badges/55fe1371-e398-462f-9d7e-3aec946196d9" },
+  { name: "SAP Certified - Joule Studio Developer", issuer: "SAP", when: "Dec 2026",
+    href: "https://www.credly.com/badges/079d8f27-5933-4804-93da-41ef6229611b" },
   { name: "Claude Code in Action", issuer: "Anthropic", when: "May 2026",
     href: "https://drive.google.com/file/d/1nhwBZrxIzAATYvbfRV8eXRl8Sj4UW4DG/view?usp=sharing" },
   { name: "AWS Solutions Architect Associate", issuer: "Amazon Web Services", when: "exam in December 2026", inProgress: true },
