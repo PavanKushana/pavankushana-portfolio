@@ -79,7 +79,7 @@ export const about = {
     "I studied Information Technology in India and did an IT Operations internship at Sears, working on AWS " +
       "infrastructure. That's where I got into cloud. Now I'm doing my Master's at Bauhaus-Universität Weimar.",
     "Alongside my studies, I'm preparing for cloud and DevOps engineering roles. I'm learning Docker, Kubernetes " +
-      "and CI/CD, and working towards the AWS Solutions Architect Associate certification. My latest project, " +
+      "and CI/CD. My latest project, " +
       "Lifeguard-Agent, is an AI on-call engineer that finds why a server broke and suggests fixes, but changes " +
       "nothing without a human's approval.",
   ],
@@ -205,7 +205,7 @@ export const projects = [
 // the last poster: what's coming next (not a project, so it has no case study)
 export const nextUp = {
   title: "Next",
-  items: ["AWS Solutions Architect Associate, exam in December 2026", "Docker, Kubernetes and CI/CD", "The second year of my Master's"],
+  items: ["Docker, Kubernetes and CI/CD", "The second year of my Master's"],
 };
 
 // skills as tiles; field = which shape and colour they belong to ("code" and "tools" are the black ones)
@@ -252,7 +252,7 @@ export const interview = [
   { q: "How many hours can you work?",
     a: "20 hours a week during the semester and full time in the semester breaks. I hold a German student residence permit." },
   { q: "Why cloud and DevOps?",
-    a: "During my IT Operations internship at Sears I worked on AWS. That's where I got into cloud. Now I'm learning Docker, Kubernetes and CI/CD properly, and I'm preparing for the AWS Solutions Architect Associate exam in December." },
+    a: "During my IT Operations internship at Sears I worked on AWS. That's where I got into cloud. Now I'm learning Docker, Kubernetes and CI/CD properly." },
   { q: "What is Lifeguard-Agent?",
     a: "An AI on-call engineer I built solo for the Nebius x NVIDIA Global AI Hackathon. Three NVIDIA Nemotron models find out why a server broke and suggest fixes, and nothing changes until a human approves. I tested it on 100 runs, and it also fixed three real faults on a Nebius VM." },
   { q: "What did you do in the Debate Arena?",
@@ -272,7 +272,6 @@ export const certs = [
     href: "https://www.credly.com/badges/079d8f27-5933-4804-93da-41ef6229611b" },
   { name: "Claude Code in Action", issuer: "Anthropic", when: "May 2026",
     href: "https://drive.google.com/file/d/1nhwBZrxIzAATYvbfRV8eXRl8Sj4UW4DG/view?usp=sharing" },
-  { name: "AWS Solutions Architect Associate", issuer: "Amazon Web Services", when: "exam in December 2026", inProgress: true },
 ];
 
 export const languages = [

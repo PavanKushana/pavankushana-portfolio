@@ -68,7 +68,7 @@ export const about = {
       "dem ich an AWS-Infrastruktur gearbeitet habe. Dort bin ich zur Cloud gekommen. Jetzt mache ich meinen " +
       "Master an der Bauhaus-Universität Weimar.",
     "Neben dem Studium bereite ich mich auf Stellen im Cloud- und DevOps-Engineering vor. Ich lerne Docker, " +
-      "Kubernetes und CI/CD und arbeite auf die Zertifizierung AWS Solutions Architect Associate hin. Mein " +
+      "Kubernetes und CI/CD. Mein " +
       "neuestes Projekt, Lifeguard-Agent, ist ein KI-Agent für die Rufbereitschaft. Er findet heraus, warum ein " +
       "Server ausgefallen ist, und schlägt Lösungen vor. Ändern darf er aber nichts, solange kein Mensch zugestimmt hat.",
   ],
@@ -191,7 +191,7 @@ export const projects = [
 // the last poster: what's coming next (not a project, so it has no case study)
 export const nextUp = {
   title: "Als Nächstes",
-  items: ["AWS Solutions Architect Associate, Prüfung im Dezember 2026", "Docker, Kubernetes und CI/CD", "Das zweite Jahr meines Masterstudiums"],
+  items: ["Docker, Kubernetes und CI/CD", "Das zweite Jahr meines Masterstudiums"],
 };
 
 // skills as tiles; field = which shape and colour they belong to ("code" and "tools" are the black ones)
@@ -238,7 +238,7 @@ export const interview = [
   { q: "Wie viele Stunden können Sie arbeiten?",
     a: "20 Stunden pro Woche im Semester und Vollzeit in den Semesterferien. Ich habe eine Aufenthaltserlaubnis zum Studium in Deutschland." },
   { q: "Warum Cloud und DevOps?",
-    a: "In meinem IT-Operations-Praktikum bei Sears habe ich mit AWS gearbeitet. Dort bin ich zur Cloud gekommen. Jetzt lerne ich Docker, Kubernetes und CI/CD richtig und bereite mich auf die Prüfung zum AWS Solutions Architect Associate im Dezember vor." },
+    a: "In meinem IT-Operations-Praktikum bei Sears habe ich mit AWS gearbeitet. Dort bin ich zur Cloud gekommen. Jetzt lerne ich Docker, Kubernetes und CI/CD richtig." },
   { q: "Was ist Lifeguard-Agent?",
     a: "Ein KI-Agent für die Rufbereitschaft, den ich allein für den Nebius x NVIDIA Global AI Hackathon gebaut habe. Drei NVIDIA-Nemotron-Modelle finden heraus, warum ein Server ausgefallen ist, und schlagen Lösungen vor. Geändert wird nichts, solange kein Mensch zugestimmt hat. Ich habe ihn in 100 Durchläufen getestet, und auf einer Nebius-VM hat er außerdem drei echte Fehler behoben." },
   { q: "Was haben Sie in der Debate Arena gemacht?",
@@ -258,7 +258,6 @@ export const certs = [
     href: "https://www.credly.com/badges/079d8f27-5933-4804-93da-41ef6229611b" },
   { name: "Claude Code in Action", issuer: "Anthropic", when: "Mai 2026",
     href: "https://drive.google.com/file/d/1nhwBZrxIzAATYvbfRV8eXRl8Sj4UW4DG/view?usp=sharing" },
-  { name: "AWS Solutions Architect Associate", issuer: "Amazon Web Services", when: "Prüfung im Dezember 2026", inProgress: true },
 ];
 
 export const languages = [
